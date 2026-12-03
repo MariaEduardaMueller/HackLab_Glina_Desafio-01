@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: lina-cota-tokenizada
+    runtime: static
+    buildCommand: echo "sem build"
+    staticPublishPath: .
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: no-referrer
